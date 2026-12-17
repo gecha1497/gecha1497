@@ -26,3 +26,6 @@ Software Engineering
 Gondar, Ethiopia 🇪🇹
 University: University of Gondar
 Learning, teaching, researching, and building innovative solutions through technology.
+
+🌐 Portfolio
+[Visit my professional portfolio](https://gecha1497.github.io/)
